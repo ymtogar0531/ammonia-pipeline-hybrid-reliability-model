@@ -1,13 +1,12 @@
-"""Core functions for the hypothetical ammonia process-pipeline model.
+"""Reusable functions for the hypothetical ammonia process-pipeline model.
 
-The functions implement:
-1. Faraday-law conversion of corrosion current density to uniform penetration rate.
-2. ASME B31.3-2024 straight-pipe pressure-thickness screening equation.
-3. One-parameter Weibull reliability calculations with fixed shape parameter.
+The reliability function uses the two-parameter Weibull distribution.
+The shape parameter beta is fixed by the project assumptions, while the
+scale parameter eta is derived from the deterministic wall-thickness model.
 """
 import numpy as np
 
-K1_ASTMG102 = 3.27e-3  # mm/year conversion constant for i_corr in uA/cm2, EW, rho
+K1_ASTMG102 = 3.27e-3  # mm/year; i_corr in microampere/cm2
 
 def corrosion_rate_mm_month(i_corr_uA_cm2, equivalent_weight_g_eq, density_g_cm3):
     if i_corr_uA_cm2 < 0:
