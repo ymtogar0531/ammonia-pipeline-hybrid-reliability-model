@@ -44,18 +44,18 @@ Notebook bersifat mandiri (*self-contained*) dan mendefinisikan fungsi perhitung
 
 Model menggunakan bentuk konversi Hukum Faraday sebagaimana dijelaskan ASTM G102-23:
 
-\[
+$$
 CR_{\mathrm{mm/year}} =
 3.27 \times 10^{-3}
 \frac{i_{\mathrm{corr}} EW}{\rho}
-\]
+$$
 
 dengan:
-- \(i_{\mathrm{corr}}\): corrosion current density dalam \(\mu A/cm^2\);
-- \(EW\): equivalent weight numerik untuk reaksi pelarutan logam;
-- \(\rho\): densitas material dalam \(g/cm^3\).
+- $i_{\mathrm{corr}}$: corrosion current density dalam $\mu A/cm^2$;
+- $EW$: equivalent weight numerik untuk reaksi pelarutan logam;
+- $\rho$: densitas material dalam $g/cm^3$.
 
-Model mengasumsikan besi larut sebagai \(Fe^{2+}\), sehingga \(EW=55.845/2=27.9225\). Model membagi hasil mm/year dengan 12 untuk memperoleh mm/month.
+Model mengasumsikan besi larut sebagai $Fe^{2+}$, sehingga $EW=55.845/2=27.9225$. Model membagi hasil mm/year dengan 12 untuk memperoleh mm/month.
 
 **Catatan penting:** tiga nilai corrosion current density pada notebook merupakan nilai asumsi yang dihitung balik untuk mempertahankan skenario corrosion rate dari workbook awal, yaitu 0,01; 0,02; dan 0,03 mm/month. Nilai tersebut bukan hasil pengukuran LPR atau data lapangan. Dengan demikian, model menjalankan konversi berbasis Hukum Faraday untuk studi skenario, bukan memprediksi corrosion current density dari kondisi elektrokimia lingkungan.
 
@@ -63,41 +63,41 @@ Model mengasumsikan besi larut sebagai \(Fe^{2+}\), sehingga \(EW=55.845/2=27.92
 
 Model menggunakan bentuk persamaan ASME B31.3-2024 Paragraph 304.1.2 Equation (3a):
 
-\[
+$$
 t_p = \frac{PD}{2(SEW+PY)}
-\]
+$$
 
-dengan \(P\) dalam MPa, \(D\) dalam mm, dan \(S\) dalam MPa. Model memeriksa batas penerapan persamaan, yaitu \(t_p < D/6\) dan \(P/(SE) \leq 0.385\).
+dengan $P$ dalam MPa, $D$ dalam mm, dan $S$ dalam MPa. Model memeriksa batas penerapan persamaan, yaitu $t_p < D/6$ dan $P/(SE) \leq 0.385$.
 
 Dengan input hipotetik yang digunakan, model menghasilkan pressure-only design thickness sekitar **5,8223 mm**.
 
-Nilai tersebut belum memasukkan mechanical allowance, corrosion allowance, erosion allowance, maupun manufacturing tolerance. Karena itu, model menggunakan \(t_p\) hanya sebagai *pressure-only screening threshold*, bukan sebagai minimum required thickness final yang telah memenuhi seluruh persyaratan kode.
+Nilai tersebut belum memasukkan mechanical allowance, corrosion allowance, erosion allowance, maupun manufacturing tolerance. Karena itu, model menggunakan $t_p$ hanya sebagai *pressure-only screening threshold*, bukan sebagai minimum required thickness final yang telah memenuhi seluruh persyaratan kode.
 
 ### 4.3 Remaining wall thickness
 
-\[
+$$
 t_w(t)=\max(0,t_0-CR \times t)
-\]
+$$
 
 Model mengasumsikan corrosion rate konstan pada setiap skenario. Fungsi maksimum nol mencegah model menghasilkan ketebalan negatif. Proyeksi ketebalan di bawah pressure-only screening threshold menunjukkan bahwa skenario telah melewati batas screening model dan tidak boleh ditafsirkan sebagai kondisi operasi yang dapat diterima.
 
 ### 4.4 Weibull reliability dan probability of failure
 
-\[
+$$
 R(t)=\exp\left[-\left(\frac{t}{\eta}\right)^\beta\right]
-\]
+$$
 
-\[
+$$
 PoF(t)=1-R(t)
-\]
+$$
 
-Model menetapkan shape parameter \(\beta=2.5\) dan menghitung scale parameter sebagai:
+Model menetapkan shape parameter $\beta=2.5$ dan menghitung scale parameter sebagai:
 
-\[
+$$
 \eta=\frac{t_0-t_p}{CR}
-\]
+$$
 
-Nilai \(\eta\) berfungsi sebagai *characteristic-life proxy* yang diturunkan dari waktu nominal untuk mencapai pressure-only screening threshold. Model tidak melakukan statistical fitting terhadap failure-time dataset. Pada \(t=\eta\), distribusi Weibull menghasilkan PoF sebesar 63,21%; oleh karena itu, \(\eta\) bukan waktu kegagalan deterministik.
+Nilai $\eta$ berfungsi sebagai *characteristic-life proxy* yang diturunkan dari waktu nominal untuk mencapai pressure-only screening threshold. Model tidak melakukan statistical fitting terhadap failure-time dataset. Pada $t=\eta$, distribusi Weibull menghasilkan PoF sebesar 63,21%; oleh karena itu, $\eta$ bukan waktu kegagalan deterministik.
 
 Model menggunakan PoF threshold 10% hanya untuk demonstrasi matematis. Nilai tersebut bukan risk acceptance criterion, interval inspeksi RBI, maupun rekomendasi operasi.
 
@@ -157,12 +157,12 @@ Notebook menjalankan 30 pemeriksaan matematis yang mencakup:
 - kondisi awal remaining wall thickness, reliability, dan PoF;
 - tren monotonic wall-thickness degradation;
 - tren monotonic reliability dan PoF;
-- identitas \(R(t)+PoF(t)=1\);
+- identitas $R(t)+PoF(t)=1$;
 - konsistensi waktu nominal mencapai pressure-only screening threshold;
 - konsistensi perhitungan PoF threshold;
 - batas penerapan persamaan pressure thickness.
 
-Salinan notebook yang tersimpan di repository menampilkan hasil **30 dari 30 pemeriksaan lulus** pada eksekusi sebelumnya. Pengguna tetap perlu menjalankan ulang notebook di Google Colab untuk mengonfirmasi reproducibility pada platform yang diminta.
+Pengujian notebook di Google Colab melalui **Runtime > Run all** menghasilkan **30 dari 30 pemeriksaan matematis lulus (100%)** tanpa error yang dilaporkan. Notebook juga berhasil menghasilkan tiga grafik PNG dan dua file CSV pada direktori `outputs/`. Hasil ini menunjukkan konsistensi matematis dan keberhasilan eksekusi model pada skenario yang diuji. Pemeriksaan ini bukan validasi empiris terhadap data kegagalan atau hasil inspeksi pipa ammonia aktual.
 
 ## 9. Batasan engineering
 
