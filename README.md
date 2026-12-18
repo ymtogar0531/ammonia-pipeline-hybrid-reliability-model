@@ -21,7 +21,7 @@ Perhitungannya berjalan sebagai satu rantai:
 
 ## Kaitan dengan proposal tesis
 
-Model ini adalah versi kecil dari proposal tesis *Pengembangan Model Penjadwalan Inspeksi Berbasis Risiko Dinamis pada Pipeline Ammonia Cair Bertekanan di Indonesia* (koridor konseptual Pupuk Kujang–PLTU Banten 2 Labuan). Geometri dan kondisi operasi diambil dari basis kasus provisional tesis: NPS 4 Sch 40, tekanan operasi 18 barg, tekanan desain 25 barg, temperatur 25 °C, kelas bukaan 5 mm dan 25 mm, dan inventori terisolasi skenario ESD B.
+Model ini adalah berkonsep dari sebagian kecil perhitungan pada tesis *Pengembangan Model Penjadwalan Inspeksi Berbasis Risiko Dinamis pada Pipeline Ammonia Cair Bertekanan di Indonesia* (koridor konseptual Pupuk Kujang–PLTU Banten 2 Labuan). Geometri dan kondisi operasi diambil dari basis kasus provisional tesis: NPS 4 Sch 40, tekanan operasi 18 barg, tekanan desain 25 barg, temperatur 25 °C, kelas bukaan 5 mm dan 25 mm, dan inventori terisolasi skenario ESD B.
 
 | Lapisan tesis | Status di tugas ini |
 |---|---|
