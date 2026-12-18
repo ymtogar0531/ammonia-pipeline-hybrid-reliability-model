@@ -1,0 +1,7 @@
+Skenario korosi,Bukaan,Kategori CoF,Kategori PoF th 20,Skor th 20,Level th 20,Tahun trigger (skor ≥ 7)
+Low,Small,3,2,5,Sedang,tidak dalam 20 th
+Low,Medium,5,2,7,Tinggi,20
+Base,Small,3,4,7,Tinggi,15
+Base,Medium,5,4,9,Sangat tinggi,11
+High,Small,3,5,8,Tinggi,8
+High,Medium,5,5,10,Sangat tinggi,5
