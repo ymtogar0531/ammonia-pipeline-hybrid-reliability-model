@@ -2,7 +2,7 @@
 
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ymtogar0531/ammonia-pipeline-hybrid-reliability-model/blob/main/Ammonia_Pipeline_Hybrid_Reliability_Model.ipynb)
 
-Tugas Pengganti UAS: Pemodelan Berbasis Python di Google Colab.
+Tugas Analisis Data Keselamatan Proses 2026: Pemodelan Berbasis Python di Google Collab.
 Domain: **process safety**, integritas pipeline, dan risk-based inspection (RBI).
 Jenis model: **first-principle** dengan propagasi ketidakpastian Monte Carlo (tanpa machine learning).
 
@@ -94,11 +94,11 @@ Notebook menjalankan 34 pemeriksaan otomatis, antara lain: laju korosi naik keti
 
 ## Asumsi dan keterbatasan
 
-- Rp, konstanta Tafel, dan tebal minimum struktural (2,3 mm) adalah asumsi. Di tesis nilai-nilai ini perlu diganti dengan data LPR, ILI, atau benchmark yang dapat ditelusuri.
-- Laju korosi dianggap konstan dan seragam. SCC akibat ammonia, pitting, korosi internal, dan third-party damage tidak dihitung.
-- Laju release memakai tekanan operasi tetap. Penurunan tekanan setelah isolasi ESD, perilaku dense gas, dan medan tidak dihitung, sehingga jarak bahaya adalah batas atas untuk screening. Full-bore rupture tidak dihitung.
-- Batas kategori matriks risiko bersifat ilustratif dan belum memasukkan probabilitas ukuran bukaan, frekuensi cuaca, populasi, maupun model probit.
-- Lapisan Dynamic Bayesian Network (pembaruan PoF dari hasil inspeksi) belum dimasukkan.
+1. Rp, konstanta Tafel, dan tebal minimum struktural (2,3 mm) adalah asumsi. Di tesis nilai-nilai ini perlu diganti dengan data LPR, ILI, atau benchmark yang dapat ditelusuri.
+2. Laju korosi dianggap konstan dan seragam. SCC akibat ammonia, pitting, korosi internal, dan third-party damage tidak dihitung.
+3. Laju release memakai tekanan operasi tetap. Penurunan tekanan setelah isolasi ESD, perilaku dense gas, dan medan tidak dihitung, sehingga jarak bahaya adalah batas atas untuk screening. Full-bore rupture tidak dihitung.
+4. Batas kategori matriks risiko bersifat ilustratif dan belum memasukkan probabilitas ukuran bukaan, frekuensi cuaca, populasi, maupun model probit.
+5. Lapisan Dynamic Bayesian Network (pembaruan PoF dari hasil inspeksi) belum dimasukkan.
 
 ## Referensi
 
