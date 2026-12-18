@@ -1,0 +1,4 @@
+scenario,Rp_ohm_cm2,description,i_corr_uA_cm2,CR_mm_yr
+Low,6000,CP bekerja baik di sekitar coating defect,4.070777247069041,0.04722855502132184
+Base,3000,proteksi CP sebagian,8.141554494138083,0.09445711004264368
+High,1500,CP kurang efektif dan tanah agresif,16.283108988276165,0.18891422008528735

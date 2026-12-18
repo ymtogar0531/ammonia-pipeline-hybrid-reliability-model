@@ -1,0 +1,35 @@
+Pemeriksaan,Lulus
+CR naik dari Low ke High,True
+CR sebanding terbalik dengan Rp,True
+B Stern-Geary berada di rentang 13 sampai 52 mV,True
+t_p < D/6 (rumus pipa dinding tipis berlaku),True
+t_crit lebih kecil dari t0 minimum,True
+Low: PoF kumulatif mulai dari 0,True
+Low: PoF kumulatif tidak turun,True
+Low: PoF tahunan di antara 0 dan 1,True
+Low: PoF tahunan konsisten dengan PoF kumulatif,True
+Low: median waktu gagal dekat nilai deterministik (±25%),True
+Low: beta Weibull positif dan hazard naik (beta > 1),True
+Base: PoF kumulatif mulai dari 0,True
+Base: PoF kumulatif tidak turun,True
+Base: PoF tahunan di antara 0 dan 1,True
+Base: PoF tahunan konsisten dengan PoF kumulatif,True
+Base: median waktu gagal dekat nilai deterministik (±25%),True
+Base: beta Weibull positif dan hazard naik (beta > 1),True
+High: PoF kumulatif mulai dari 0,True
+High: PoF kumulatif tidak turun,True
+High: PoF tahunan di antara 0 dan 1,True
+High: PoF tahunan konsisten dengan PoF kumulatif,True
+High: median waktu gagal dekat nilai deterministik (±25%),True
+High: beta Weibull positif dan hazard naik (beta > 1),True
+PoF th 20 naik dari Low ke High,True
+Fraksi flash di antara 0 dan 1,True
+Massa release tidak melebihi inventori terisolasi,True
+Konsentrasi turun terhadap jarak,True
+Cuaca D: jarak ERPG-2 naik dengan ukuran bukaan,True
+Cuaca D: jarak ERPG-2 > jarak ERPG-3,True
+Cuaca F: jarak ERPG-2 naik dengan ukuran bukaan,True
+Cuaca F: jarak ERPG-2 > jarak ERPG-3,True
+Cuaca F memberi jarak lebih jauh dari D,True
+Skor risiko di antara 2 dan 10,True
+Skor risiko tahun 20 tidak lebih rendah dari tahun 1,True

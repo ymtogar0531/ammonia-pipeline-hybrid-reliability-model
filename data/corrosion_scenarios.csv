@@ -1,0 +1,4 @@
+scenario,Rp_ohm_cm2,description
+Low,6000,CP bekerja baik di sekitar coating defect
+Base,3000,proteksi CP sebagian
+High,1500,CP kurang efektif dan tanah agresif
